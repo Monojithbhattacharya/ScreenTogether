@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import ProfileOverview from '../Profile/ProfileOverview'
 import ProfileInformation from '../Profile/ProfileInformation'
 import { ProfileConst } from '../../../Constants'
