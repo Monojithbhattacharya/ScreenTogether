@@ -1,0 +1,12 @@
+{
+  "name": "screen-together-webapp",
+  "version": "1.0.0",
+  "description": "Screen Together is a webapp helps people to connect and watch movies with the closed ones anywhere in the world!",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Monojit Bhattacharya",
+  "license": "ISC"
+}

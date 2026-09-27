@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root {
+    background: #070b12;
+    color: white;
+    font-family: Montserrat;
+    margin: 0;
+    border: 0;
+}
