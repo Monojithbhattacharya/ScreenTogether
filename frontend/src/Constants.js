@@ -78,3 +78,12 @@ export const ProfileInfoConst = {
         editbtn : 'Edit',
         cancelbtn : 'Cancel'
 }
+
+export const RecentroomsConst = {
+        page: 'Recent Rooms',
+        info: 'Your recently created and joined rooms',
+        activity : 'Recent activity',
+        filters : ['All', 'Created', 'Joined'],
+        cardtableheader : ['Room', 'Activity', 'Created By', 'People', 'Date'],
+        roomId : 'Room ID : '
+}

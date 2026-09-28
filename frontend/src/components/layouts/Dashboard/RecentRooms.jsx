@@ -2,11 +2,23 @@ import React from 'react'
 import { UsersRound, Plus } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 import { RecentRoomLayout } from '../../../Constants'
+import RecentRoomsCard from '../RecentRooms/RecentroomsCard'
+import Dashboard from './Dashboard'
 
 const RecentRooms = () => {
     const navigate = useNavigate()
 
-    const rooms = []
+    const rooms = [
+        // {
+        //     id: 1,
+        //     name: 'Friday Movie Night',
+        //     type: 'Created',
+        //     createdBy: 'Alex',
+        //     participants: 5,
+        //     lastActive: '12 min ago',
+        //     date: 'Sep 28, 2026',
+        // }
+    ]
 
     return (
         <section className='mt-5 overflow-hidden rounded-xl border border-gray-800 bg-[#0d141d]'>
@@ -16,7 +28,7 @@ const RecentRooms = () => {
                 </h2>
                 <button
                     type='button'
-                    onClick={() => navigate('/rooms')}
+                    onClick={() => navigate('/recentrooms')}
                     className='text-sm text-violet-400 transition hover:text-violet-300'
                 >
                     {RecentRoomLayout.viewoption}
@@ -43,9 +55,7 @@ const RecentRooms = () => {
                     </button>
                 </div>
             ) : (
-                <div className='grid grid-cols-1 gap-3 p-5 sm:grid-cols-2 lg:grid-cols-3'>
-                    {/* Recent room cards */}
-                </div>
+                <RecentRoomsCard rooms={rooms} page={'Dashboard'}/>
             )}
         </section>
     )

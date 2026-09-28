@@ -1,11 +1,12 @@
 import React from 'react'
 import { Search, Bell, ChevronDown } from 'lucide-react'
 
-const Header = () => {
+const Header = ({ children }) => {
+
     return (
         <header className='sticky top-0 z-30 h-19 border-b border-gray-900/70 bg-[#0b1018]/95 backdrop-blur-md'>
-            <div className='flex h-full items-center justify-between gap-4 px-4 pl-16 sm:px-6 sm:pl-16 md:px-7 md:pl-7 lg:px-8'>
-                <div className='relative w-full max-w-102.5'>
+            <div className={`flex h-full items-center ${children.type.name === 'Dashboard' ? 'justify-between' : 'justify-end'} gap-4 px-4 pl-16 sm:px-6 sm:pl-16 md:px-7 md:pl-7 lg:px-8`}>
+                <div className={`relative w-full max-w-102.5 ${children.type.name === 'Dashboard' ? 'block' : 'hidden'}`}>
                     <Search
                         size={19}
                         className='absolute left-4 top-1/2 -translate-y-1/2 text-gray-500'
